@@ -5,6 +5,21 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.7] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.1.6, each with green checks:
+
+- security(deps): certifi und opentelemetry anheben (#83)
+- ci(dependabot): monatlich und gruppiert (#82)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#75)
+- chore(deps): pydantic, pydantic-settings, pytest, pytest-asyncio mit neuen Locks (#88)
+- chore(docker): bump eclipse-mosquitto from 2.0 to 2.0 (#81)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#89)
+
+---
+
 ## [1.1.6] - 2026-10-12
 
 ### Changed
