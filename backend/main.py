@@ -38,7 +38,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="GardenFlow",
     description="Modular Home Garden Automation Toolkit",
-    version="1.1.6",
+    version="1.1.7",
     lifespan=lifespan,
 )
 
